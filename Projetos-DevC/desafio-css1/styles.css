@@ -1,0 +1,117 @@
+* {
+   font-family: 'Poppins', sans-serif;
+   margin: 0;
+   padding: 0;
+   box-sizing: border-box;
+}
+
+header {
+   margin: 47px 0 142.2px 42px;
+}
+
+img {
+   width: 595.1782px;
+   height: 500.0049px;
+   margin: 50px 0 0 25px;
+   display: inline-block;
+}
+
+.link-header {
+   font-weight: 400;
+   font-size: 14px;
+   line-height: normal;
+   color: #17233D;
+   cursor: pointer;
+   margin-right: 32px;
+}
+
+.button-header {
+   width: 124px;
+   height: 51px;
+   border-radius: 6px;
+   border: 1px solid #4CB538;
+   background: #6FBF44;
+   color: #FFF;
+   cursor: pointer;
+}
+
+
+section {
+   display: inline-block;
+   margin-left: 84px;
+   width: 493px;
+}
+
+h1 {
+   color: #161A49;
+
+   font-size: 62px;
+   font-weight: 700;
+   line-height: 82px;
+
+
+}
+
+p {
+   color: #4B505A;
+
+   font-size: 18px;
+   font-weight: 400;
+   line-height: 33px;
+   margin-top: 33px;
+   margin-bottom: 90px;
+}
+
+.button-learn-more {
+
+   color: #6FBF44;
+   font-size: 18px;
+   font-weight: 500;
+   line-height: normal;
+   border: none;
+   background: transparent;
+   cursor: pointer;
+}
+@media screen and (max-width: 600px){
+
+.link-header{
+   display:none;
+}
+.button-header{
+   margin-left: 420px;
+   width: 91px;
+   height: 31px;
+}
+h1{
+   width: 350px;
+   height: 60px;
+   font-size: 40px;
+   line-height: 40px;
+   text-align: center;
+   position: static;
+   margin: 55px 55px 29px 30px;
+}
+p{
+   font-size: 18px;
+   line-height: 33px;
+   width: 280px;
+   text-align: center;
+   margin: 60px 60px;
+
+
+  
+}
+.button-learn-more{
+   margin-left: 30%;
+   font-size: 18px;
+   line-height: normal;
+}
+.logo-img{
+   position: absolute;
+   margin-top: 500px;
+   max-width: 150%;
+}
+}
+
+
+
